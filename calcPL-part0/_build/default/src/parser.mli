@@ -2,7 +2,10 @@
 (* The type of tokens. *)
 
 type token = 
+  | TIMES
+  | RPAREN
   | PLUS
+  | LPAREN
   | INT of (int)
   | EOF
 
